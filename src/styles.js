@@ -15,13 +15,13 @@ export const Container = styled.div`
 `;
 
 export const Header = styled.header`
-  background-color: ${cores.bege}; background-image: url(${fundo}); background-repeat: repeat; padding: 64px 0 40px; text-align: center;
+  background-color: ${cores.bege}; background-image: url("${fundo}"); background-repeat: repeat; padding: 64px 0 40px; text-align: center;
   .logo { height: 57px; margin-bottom: 40px; }
   p { font-size: 36px; font-weight: 900; line-height: 42px; max-width: 540px; margin: 0 auto; }
 `;
 
 export const HeaderInterno = styled.header`
-  background-color: ${cores.bege}; background-image: url(${fundo}); background-repeat: repeat; padding: 24px 0;
+  background-color: ${cores.bege}; background-image: url("${fundo}"); background-repeat: repeat; padding: 24px 0;
   .linha { display: flex; justify-content: space-between; align-items: center; font-weight: bold; }
   .logo { height: 57px; }
   button { background: transparent; color: ${cores.rosa}; font-weight: bold; font-size: 16px; }
@@ -109,7 +109,7 @@ export const CarrinhoBox = styled.aside`
 `;
 
 export const Footer = styled.footer`
-  background-color: ${cores.bege}; background-image: url(${fundo}); background-repeat: repeat; text-align: center; padding: 40px 16px; font-size: 12px;
+  background-color: ${cores.bege}; background-image: url("${fundo}"); background-repeat: repeat; text-align: center; padding: 40px 16px; font-size: 12px;
   .logo { height: 57px; margin-bottom: 32px; }
   .sociais { display: flex; justify-content: center; gap: 8px; margin-bottom: 80px; }
   .sociais img { width: 24px; height: 24px; }
